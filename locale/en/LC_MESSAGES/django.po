@@ -838,3 +838,9 @@ msgstr "Five Continents of the Francophonie Prize"
 
 msgid "Guide de modération"
 msgstr "Moderation guide"
+
+msgid "Afficher le mot de passe"
+msgstr "Show password"
+
+msgid "Masquer le mot de passe"
+msgstr "Hide password"

@@ -844,3 +844,9 @@ msgstr "Preis der fünf Kontinente der Frankophonie"
 
 msgid "Guide de modération"
 msgstr "Moderations-Handbuch"
+
+msgid "Afficher le mot de passe"
+msgstr "Passwort anzeigen"
+
+msgid "Masquer le mot de passe"
+msgstr "Passwort verbergen"

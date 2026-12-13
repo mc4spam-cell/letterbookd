@@ -843,3 +843,9 @@ msgstr "Premio de los cinco continentes de la francofonía"
 
 msgid "Guide de modération"
 msgstr "Guía de moderación"
+
+msgid "Afficher le mot de passe"
+msgstr "Mostrar contraseña"
+
+msgid "Masquer le mot de passe"
+msgstr "Ocultar contraseña"

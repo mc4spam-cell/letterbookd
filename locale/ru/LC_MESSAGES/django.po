@@ -837,3 +837,9 @@ msgstr "Премия пяти континентов франкофонии"
 
 msgid "Guide de modération"
 msgstr "Руководство модерации"
+
+msgid "Afficher le mot de passe"
+msgstr "Показать пароль"
+
+msgid "Masquer le mot de passe"
+msgstr "Скрыть пароль"
