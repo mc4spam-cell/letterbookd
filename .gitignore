@@ -16,3 +16,4 @@ htmlcov/
 .DS_Store
 *.mo
 cis-report.html
+.claude/
