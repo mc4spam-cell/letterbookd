@@ -31,6 +31,9 @@ step "manage.py check --deploy (DEBUG=0)"
 DJANGO_DEBUG=0 DJANGO_SECRET_KEY="preflight-$(openssl rand -hex 32)" DJANGO_ALLOWED_HOSTS=$HOST \
   "$PY" manage.py check --deploy --fail-level ERROR
 
+step "migrations: none missing"
+DJANGO_DEBUG=1 DJANGO_SECRET_KEY=test "$PY" manage.py makemigrations --check --dry-run
+
 [ "${SKIP_SMOKE:-0}" = 1 ] && { echo "\nSKIP_SMOKE=1: Docker smoke skipped"; exit 0; }
 
 step "docker build"
